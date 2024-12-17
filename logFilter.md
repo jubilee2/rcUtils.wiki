@@ -13,6 +13,7 @@ A character vector of types to filter by (or 'all' for all types).
 #### Type Mappings
 |Type	|Event	|Patterns|
 |-------|-------|--------|
+|all	|All events below||
 |manage	|Manage/Design|^Manage/Design$|
 |export	|Data export|^Data export, ^PDF Export with data Record|
 |user	|User or role created-updated-deleted|^(Add\|Update\|Delete) user, ^(Create\|Edit\|Delete) user role, ^User assigned to role, ^User removed|
