@@ -62,7 +62,7 @@ log_details <- "Open data query (Record: 1, Event: Event 1, Comment: \"with comm
 result <- logDetailsParseDQ(log_details)
 ```
 Output:
-R
+```R
 $Action
 [1] "Open data query"
 
